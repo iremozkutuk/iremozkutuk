@@ -55,107 +55,59 @@
 
 ---
 
+
 ## 📱 Professional Mobile Applications
 
 A selection of professional mobile application projects I have worked on.
 
 <table>
-<tr>
-<td width="30%" align="center">
-<img src="./ispartada-yasam.png" width="180" alt="Isparta'da Yaşam"/>
-</td>
-<td width="70%">
-
-### 📍 Isparta'da Yaşam
-
-**City & Lifestyle Application**
-
-A mobile application designed to help users discover local news, events, businesses and city services.
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![GetX](https://img.shields.io/badge/GetX-7856D8?style=flat-square)
-
-**Available on:** App Store & Google Play
-
-</td>
-</tr>
-
-<tr>
-<td width="30%" align="center">
-<img src="./itso.png" width="180" alt="ITSO"/>
-</td>
-<td width="70%">
-
-### 🏢 ITSO
-
-**Chamber of Commerce & Industry Application**
-
-A corporate mobile application designed for the Isparta Chamber of Commerce and Industry, providing access to institutional information and services.
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-
-</td>
-</tr>
-
-<tr>
-<td width="30%" align="center">
-<img src="./igiad.png" width="180" alt="IGIAD"/>
-</td>
-<td width="70%">
-
-### 🤝 İGİAD
-
-**Business Association Application**
-
-A corporate mobile application featuring member information, event calendars, surveys, announcements and association services.
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-
-</td>
-</tr>
-
-<tr>
-<td width="30%" align="center">
-<img src="./yesil-paket.png" width="180" alt="Yeşil Paket"/>
-</td>
-<td width="70%">
-
-### 🌿 Yeşil Paket
-
-**Sustainable Delivery Application**
-
-A mobile application focused on environmentally conscious delivery services and sustainable logistics.
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-
-</td>
-</tr>
-
-<tr>
-<td width="30%" align="center">
-<img src="./visor-ai.png" width="180" alt="VISOR-AI"/>
-</td>
-<td width="70%">
-
-### 🎯 VISOR-AI
-
-**Sensor-Based Training & Performance Analysis**
-
-A mobile application focused on sensor-based training, hardware integration, session tracking and performance visualization.
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-
-</td>
-</tr>
+  <tr>
+    <td align="center" width="25%">
+      <img src="./ispartada-yasam.png" height="280" alt="Isparta'da Yaşam"/>
+      <br/><br/>
+      <b>Isparta'da Yaşam</b>
+      <br/>
+      <sub>City & Lifestyle</sub>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
+    </td>
+    <td align="center" width="25%">
+      <img src="./igiad.png" height="280" alt="IGIAD"/>
+      <br/><br/>
+      <b>İGİAD</b>
+      <br/>
+      <sub>Business Association</sub>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/>
+    </td>
+    <td align="center" width="25%">
+      <img src="./yesil-paket.png" height="280" alt="Yeşil Paket"/>
+      <br/><br/>
+      <b>Yeşil Paket</b>
+      <br/>
+      <sub>Sustainable Delivery</sub>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/>
+    </td>
+    <td align="center" width="25%">
+      <img src="./visor-ai.png" height="280" alt="VISOR-AI"/>
+      <br/><br/>
+      <b>VISOR-AI</b>
+      <br/>
+      <sub>Performance Analysis</sub>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
+    </td>
+  </tr>
 </table>
+
+---
 
 ---
 
