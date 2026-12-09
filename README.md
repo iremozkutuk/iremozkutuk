@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:211638,100:9966FF&height=220&section=header&text=İrem%20Özkütük&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
+
 
 ### Mobile Application Developer
 
